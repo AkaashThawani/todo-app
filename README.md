@@ -57,7 +57,7 @@ A modern, full-stack todo application built with React, Redux Toolkit, Node.js, 
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/AkaashThawani/todo-app
 cd todo-app
 ```
 
